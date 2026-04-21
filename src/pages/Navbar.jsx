@@ -9,8 +9,8 @@ const Navbar = () => {
       <div className="flex items-center h-16 px-6 relative">
 
         {/* CENTER SEARCH */}
-        <div className="absolute left-1/2 -translate-x-1/2">
-          <div className="flex items-center bg-white rounded-lg gap-2 px-4 py-2 shadow">
+        <div className="absolute left-1/2 -translate-x-1/2 border border-white rounded-lg">
+          <div className="flex items-center bg-white rounded-lg gap-2 px-4 py-2 shadow ">
             <LuSearch />
             <input
               type="text"

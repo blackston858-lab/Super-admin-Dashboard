@@ -1,8 +1,11 @@
 import React from 'react'
 import Sidebar from './Sidebar'
 import Navbar from '../pages/Navbar'
-import { FaArrowTrendUp, FaShop } from 'react-icons/fa6'
+import { FaArrowTrendDown, FaArrowTrendUp, FaShop } from 'react-icons/fa6'
 import { LuFilter, LuPlus, LuSearch } from 'react-icons/lu'
+import { MdBlockFlipped, MdOutlineCalendarMonth } from 'react-icons/md'
+import { BiMessageError, BiSolidMessageAltCheck } from 'react-icons/bi'
+import { RiPassPendingLine } from 'react-icons/ri'
 
 const Admin = () => {
   return (
@@ -30,7 +33,7 @@ const Admin = () => {
             <div className='  mt-8 bg-[#e8f1f5] rounded-lg border border-white p-4' >
 
                   <h1 className='text-xl font-medium '>Business Overview </h1>
-                <div className='grid grid-cols-3 gap-2 mt-6' >
+                <div className='grid grid-cols-3 gap-8 mt-6' >
                     
 
                     {/*  CARD NO 1 */}
@@ -39,8 +42,8 @@ const Admin = () => {
 
                         <div className='flex justify-around'>
                             <div className='flex flex-col '> 
-                                <h1>Total Businesses</h1>
-                                <h1 className='text-2xl font-bold'> 150 </h1>
+                                <h1 className='text-[#605f62] font-medium' >Total Businesses</h1>
+                                <h1 className='text-2xl font-bold'> 223 </h1>
                             </div>
 
                             <div className='bg-[#c3f1f2] w-12 h-12 rounded-lg flex items-center justify-center '>
@@ -48,7 +51,7 @@ const Admin = () => {
                             </div>
                         </div>
 
-                        <h1 className='flex gap-2 items-center justify-center mt-6'><span className='flex text-red-600 items-center   gap-2'><FaArrowTrendUp     size={20} />8.3%</span>Up from Yesterday</h1>
+                        <h1 className='flex gap-2 items-center justify-center mt-6 font-medium text-[#8d8d8f ]'><span className='flex text-[#1bac2c] items-center   gap-2'><FaArrowTrendUp     size={20} />8.3%</span>Up from Yesterday</h1>
 
                     </div>
 
@@ -61,16 +64,16 @@ const Admin = () => {
 
                         <div className='flex justify-around'>
                             <div className='flex flex-col '> 
-                                <h1>Total Businesses</h1>
-                                <h1 className='text-2xl font-bold'> 150 </h1>
+                                <h1 className='text-[#605f62] font-medium'>Monthly Revenue</h1>
+                                <h1 className='text-2xl font-bold'> 80,000 </h1>
                             </div>
 
                             <div className='bg-[#c3f1f2] w-12 h-12 rounded-lg flex items-center justify-center '>
-                                <p className='text-[#25889d]'><FaShop size={24} /></p>
+                                <p className='text-[#25889d]'><MdOutlineCalendarMonth size={24} /></p>
                             </div>
                         </div>
 
-                        <h1 className='flex gap-2 items-center justify-center mt-6'><span className='flex text-red-600 items-center   gap-2'><FaArrowTrendUp     size={20} />8.3%</span>Up from Yesterday</h1>
+                        <h1 className='flex gap-2 items-center justify-center mt-6 font-medium'><span className='flex text-[#1bac2c] items-center   gap-2'><FaArrowTrendUp     size={20} />1.8%</span>Up from Yesterday</h1>
 
                     </div>
 
@@ -87,16 +90,16 @@ const Admin = () => {
 
                         <div className='flex justify-around'>
                             <div className='flex flex-col '> 
-                                <h1>Total Businesses</h1>
-                                <h1 className='text-2xl font-bold'> 150 </h1>
+                                <h1  className='text-[#605f62] font-medium'>Active Subscriptions</h1>
+                                <h1 className='text-2xl font-bold'> 214 </h1>
                             </div>
 
                             <div className='bg-[#c3f1f2] w-12 h-12 rounded-lg flex items-center justify-center '>
-                                <p className='text-[#25889d]'><FaShop size={24} /></p>
+                                <p className='text-[#25889d]'><BiSolidMessageAltCheck  size={24} /></p>
                             </div>
                         </div>
 
-                        <h1 className='flex gap-2 items-center justify-center mt-6'><span className='flex text-red-600 items-center   gap-2'><FaArrowTrendUp     size={20} />8.3%</span>Up from Yesterday</h1>
+                        <h1 className='flex gap-2 items-center justify-center mt-6 font-medium'><span className='flex text-[#1bac2c] items-center   gap-2'><FaArrowTrendUp     size={20} />1.3%</span>Up from past week</h1>
 
                     </div>
 
@@ -109,16 +112,16 @@ const Admin = () => {
 
                         <div className='flex justify-around'>
                             <div className='flex flex-col '> 
-                                <h1>Total Businesses</h1>
-                                <h1 className='text-2xl font-bold'> 150 </h1>
+                                <h1 className='text-[#605f62] font-medium'>Support Tickets</h1>
+                                <h1 className='text-2xl font-bold'> 154 </h1>
                             </div>
 
                             <div className='bg-[#c3f1f2] w-12 h-12 rounded-lg flex items-center justify-center '>
-                                <p className='text-[#25889d]'><FaShop size={24} /></p>
+                                <p className='text-[#25889d]'><BiMessageError  size={24} /></p>
                             </div>
                         </div>
 
-                        <h1 className='flex gap-2 items-center justify-center mt-6'><span className='flex text-red-600 items-center   gap-2'><FaArrowTrendUp     size={20} />8.3%</span>Up from Yesterday</h1>
+                        <h1 className='flex gap-2 items-center justify-center mt-6 font-medium'><span className='flex text-red-600 items-center   gap-2'><FaArrowTrendDown     size={20} />4.3%</span>Down from Yesterday</h1>
 
                     </div>
 
@@ -132,16 +135,16 @@ const Admin = () => {
 
                         <div className='flex justify-around'>
                             <div className='flex flex-col '> 
-                                <h1>Total Businesses</h1>
-                                <h1 className='text-2xl font-bold'> 150 </h1>
+                                <h1 className='text-[#605f62] font-medium'>Block Users</h1>
+                                <h1 className='text-2xl font-bold'> 45 </h1>
                             </div>
 
                             <div className='bg-[#c3f1f2] w-12 h-12 rounded-lg flex items-center justify-center '>
-                                <p className='text-[#25889d]'><FaShop size={24} /></p>
+                                <p className='text-[#25889d]'><MdBlockFlipped   size={24} /></p>
                             </div>
                         </div>
 
-                        <h1 className='flex gap-2 items-center justify-center mt-6'><span className='flex text-red-600 items-center   gap-2'><FaArrowTrendUp     size={20} />8.3%</span>Up from Yesterday</h1>
+                        <h1 className='flex gap-2 items-center justify-center mt-6 font-medium'><span className='flex text-[#1bac2c] items-center   gap-2'><FaArrowTrendUp     size={20} />4.3%</span>Up from Yesterday</h1>
 
                     </div>
 
@@ -155,16 +158,16 @@ const Admin = () => {
 
                         <div className='flex justify-around'>
                             <div className='flex flex-col '> 
-                                <h1>Total Businesses</h1>
-                                <h1 className='text-2xl font-bold'> 150 </h1>
+                                <h1 className='text-[#605f62] font-medium'>Pending Request</h1>
+                                <h1 className='text-2xl font-bold'> 29</h1>
                             </div>
 
                             <div className='bg-[#c3f1f2] w-12 h-12 rounded-lg flex items-center justify-center '>
-                                <p className='text-[#25889d]'><FaShop size={24} /></p>
+                                <p className='text-[#25889d]'><RiPassPendingLine size={24} /></p>
                             </div>
                         </div>
 
-                        <h1 className='flex gap-2 items-center justify-center mt-6'><span className='flex text-red-600 items-center   gap-2'><FaArrowTrendUp     size={20} />8.3%</span>Up from Yesterday</h1>
+                        <h1 className='flex gap-2 items-center justify-center mt-6 font-medium'><span className='flex text-red-600 items-center   gap-2'><FaArrowTrendDown     size={20} />4.3%</span>Down from Yesterday</h1>
 
                     </div>
 
